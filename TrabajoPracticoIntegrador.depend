@@ -1,0 +1,23 @@
+# depslib dependency file v1.0
+1751040422 source:c:\users\usuario\desktop\utn\programacion 1\cpp\trabajopracticointegrador\funciones.cpp
+	"Funciones.h"
+
+1751040321 c:\users\usuario\desktop\utn\programacion 1\cpp\trabajopracticointegrador\funciones.h
+	<string>
+	<iostream>
+
+1751037024 source:c:\users\usuario\desktop\utn\programacion 1\cpp\trabajopracticointegrador\main.cpp
+	<iostream>
+	"Funciones.h"
+
+1751646986 source:c:\users\usuario\desktop\utn\programacion 1\cpp\tpi\trabajopracticointegrador\funciones.cpp
+	"Funciones.h"
+
+1751658177 c:\users\usuario\desktop\utn\programacion 1\cpp\tpi\trabajopracticointegrador\funciones.h
+	<string>
+	<iostream>
+
+1751657786 source:c:\users\usuario\desktop\utn\programacion 1\cpp\tpi\trabajopracticointegrador\main.cpp
+	<iostream>
+	"Funciones.h"
+
